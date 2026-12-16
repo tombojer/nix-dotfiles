@@ -6,7 +6,12 @@
     enable = true;
     package = pkgs.aerospace;
 
-    settings= {
+    settings = {
+      config-version = 2;
+
+      # Keep the workspaces used by the bindings alive when empty.
+      persistent-workspaces = [ "1" "2" "3" "4" ];
+
       enable-normalization-flatten-containers = true;
       enable-normalization-opposite-orientation-for-nested-containers = true;
 
