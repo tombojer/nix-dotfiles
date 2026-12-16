@@ -6,10 +6,9 @@
     enable = true;
     onActivation = {
       autoUpdate = true;
-      # nix-darwin currently emits the removed `--force-cleanup` flag for
-      # cleanup = "uninstall", so pass the current Homebrew flag directly.
+      # Homebrew 7 removed `brew bundle --cleanup` (and nix-darwin's
+      # cleanup = "uninstall" emits the older removed flag), so no automatic cleanup.
       cleanup = "none";
-      extraFlags = [ "--cleanup" ];
       upgrade = true;
     };
 
@@ -31,7 +30,6 @@
 
     casks = [
       "rancher"
-      "orbstack"
     ];
   };
 }

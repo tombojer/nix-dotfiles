@@ -35,7 +35,7 @@
     awscli2
     eksctl
 
-    nodejs_22
+    nodejs_24
     kind
     natscli
     nsc
